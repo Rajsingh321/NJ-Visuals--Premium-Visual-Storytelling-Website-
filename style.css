@@ -515,7 +515,7 @@ linear-gradient(
   line-height: 1.7;
   margin: 0 0 18px;
 }
-
+.service-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .service-icons {
   display: flex;
   gap: 12px;
